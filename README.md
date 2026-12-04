@@ -2,7 +2,7 @@
 
 Six independent Node.js / Express backend AI applications following the [official SST Batch 2028-B Week 1 assignment guide](https://github.com/mrinal1224/L-D_AI-Batch-2028-B/tree/master/assignments/week-1).
 
-**Status (2026-12-04):** Implemented and unit-tested offline. Live Gemini/Tavily calls, dependency-backed HTTP tests, actual response screenshots and GitHub publication remain unverified. This is a development handoff, **not yet a complete submission**.
+**Status (2026-12-04):** Six applications published on GitHub. GitHub Actions passed dependency installation, syntax checking, 49 unit tests, and mocked Express HTTP contract tests. Live Gemini/Tavily runs, actual response screenshots, and tool execution logs remain pending; this is **not yet submission-ready**.
 
 ## Applications
 

@@ -1,22 +1,33 @@
-# Publish this coursework to the student's GitHub account
+# Development and evidence collection after GitHub publication
 
-This implementation has **not** been pushed to GitHub. The connected GitHub integration can update accessible repositories but could not create a new one. The student must create an empty repository first, or publish from their own authenticated Git terminal.
+**Repository:** https://github.com/Aparna-Singha/AI-Engineering-Assignments
 
-1. In GitHub, create an empty repository under `Aparna-Singha` named `AI-Engineering-Assignments`: https://github.com/new . Do **not** initialize it with README, `.gitignore` or license because this project already includes those.
-2. Extract `AI-Engineering-Assignments-Week1.zip` to a local folder, then open a terminal in the extracted `AI-Engineering-Assignments` directory.
-3. Review the source and ensure you comply with the instructor's AI-assistance and submission rules.
-4. When npm access is available, run `npm install`, `npm run check`, `npm test`, and `npm run test:http`. Install and run live provider acceptance scenarios separately with API keys kept only in `.env` files.
-5. Publish with your own authenticated Git identity:
+**Published:** 2026-12-04 on `main` (initial commit `11bfeee4aa1120e8fe1ed59b65be5e0bf7a8aacf`).
+
+**CI:** [Successful GitHub Actions run](https://github.com/Aparna-Singha/AI-Engineering-Assignments/actions/runs/47395126105) installed npm dependencies, passed JS syntax checks, passed unit tests, and passed mock-backed HTTP tests. This does **not** verify live model/search behavior.
+
+## Clone and run
 
 ```bash
-git init -b main
-git add .
-git status --short
-git commit -m "feat: implement AI Engineering Week 1 assignments"
-git remote add origin https://github.com/Aparna-Singha/AI-Engineering-Assignments.git
-git push -u origin main
+git clone https://github.com/Aparna-Singha/AI-Engineering-Assignments.git
+cd AI-Engineering-Assignments
+npm install
+npm run check
+npm test
+npm run test:http
 ```
 
-Never push `.env`, `node_modules`, API keys, or unredacted personal screenshots. If Git requires authentication, use Git Credential Manager/your configured GitHub sign-in; never paste a personal access token into the chat.
+Create an untracked `.env` from the provided `.env.example` for each assignment. Set `GOOGLE_API_KEY`, `GEMINI_MODEL`, and for assignment 03 and external-shopping comparisons in 06, `TAVILY_API_KEY`. Never share or commit these keys.
 
-**Do not claim fully verified submission readiness** until live Gemini and Tavily behaviors, at least five genuine response screenshots per assignment, and tool execution logs for agent assignments have been observed and added to the repo.
+Run each server separately, for example `npm run start --workspace=week1-01-customer-support`. Import Postman collections from each `week-1/0*/postman/collection.json` and send live requests to ports 3001–3006.
+
+## Still required before submission
+
+1. Live Gemini outputs for all six projects and real Tavily search runs for assignments 03 and 06.
+2. At least five genuine request/response screenshots per assignment (30 minimum).
+3. Actual terminal tool-call traces for agent assignments 03, 04, 05 and 06.
+4. Review secrets and personal data in all evidence; review/commit a dependency lockfile if appropriate.
+5. Update `WEEK1-VERIFICATION.md` and `SUBMISSION-CHECKLIST.md` from real evidence and then push the evidence commit.
+6. Independently review and understand generated code and comply with course AI-use requirements.
+
+Do not describe mock tests as live integration evidence.
