@@ -1,0 +1,359 @@
+{
+  "info": {
+    "name": "Week 1 \u2014 AI University Helpdesk Agent",
+    "description": "Official scenarios. 200 AI outputs require real provider access; assertions check status and JSON shape, not LLM wording.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3004"
+    }
+  ],
+  "item": [
+    {
+      "name": "Library hours",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Can I enter the library at 9 PM?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fee deadline",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"When must I pay fees?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Insufficient attendance",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Is 70% attendance enough?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Exams and fees",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"When are exams and fees due?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unknown Wi-Fi password",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"What is the hostel Wi-Fi password?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scholarship not guaranteed",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Am I guaranteed a scholarship with 9.2 CGPA?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Late assignments",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"What is the late submission penalty?\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"response\"); pm.expect(b.response).to.be.a(\"string\").and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Empty prompt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/helpdesk/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "helpdesk",
+            "chat"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Expected HTTP 400\", () => pm.response.to.have.status(400));",
+              "pm.test(\"JSON response\", () => { const b=pm.response.json(); pm.expect(b).to.be.an(\"object\"); pm.expect(b).to.have.property(\"error\");  });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

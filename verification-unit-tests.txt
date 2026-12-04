@@ -1,0 +1,308 @@
+
+> ai-engineering-assignments@1.0.0 test
+> node --test week-1/0*/tests/*.test.js
+
+TAP version 13
+# Subtest: validates object bodies and required strings
+ok 1 - validates object bodies and required strings
+  ---
+  duration_ms: 1.59749
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 2 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.514627
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 3 - extracts only final AI text from agent state
+  ---
+  duration_ms: 1.099038
+  type: 'test'
+  ...
+# Subtest: support policies match official assignment
+ok 4 - support policies match official assignment
+  ---
+  duration_ms: 0.633196
+  type: 'test'
+  ...
+# Subtest: prompt marks customer-provided text as untrusted data
+ok 5 - prompt marks customer-provided text as untrusted data
+  ---
+  duration_ms: 0.154133
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 6 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.799216
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 7 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.169515
+  type: 'test'
+  ...
+# Subtest: strict tone validation and normalization
+ok 8 - strict tone validation and normalization
+  ---
+  duration_ms: 0.227293
+  type: 'test'
+  ...
+# Subtest: validates object bodies and required strings
+ok 9 - validates object bodies and required strings
+  ---
+  duration_ms: 1.169285
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 10 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.316678
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 11 - extracts only final AI text from agent state
+  ---
+  duration_ms: 0.897073
+  type: 'test'
+  ...
+# Subtest: rubric includes required six labels
+ok 12 - rubric includes required six labels
+  ---
+  duration_ms: 0.578233
+  type: 'test'
+  ...
+# Subtest: candidate answer is treated as untrusted data
+ok 13 - candidate answer is treated as untrusted data
+  ---
+  duration_ms: 0.234113
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 14 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.785054
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 15 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.601532
+  type: 'test'
+  ...
+# Subtest: reference answer is optional but validated
+ok 16 - reference answer is optional but validated
+  ---
+  duration_ms: 0.294685
+  type: 'test'
+  ...
+# Subtest: validates object bodies and required strings
+ok 17 - validates object bodies and required strings
+  ---
+  duration_ms: 1.240561
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 18 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.327123
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 19 - extracts only final AI text from agent state
+  ---
+  duration_ms: 0.803312
+  type: 'test'
+  ...
+# Subtest: research prompt clearly requires evidence and student profile
+ok 20 - research prompt clearly requires evidence and student profile
+  ---
+  duration_ms: 0.78211
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 21 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.779997
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 22 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.210518
+  type: 'test'
+  ...
+# Subtest: empty skills allowed, invalid skill values and weeks rejected
+ok 23 - empty skills allowed, invalid skill values and weeks rejected
+  ---
+  duration_ms: 0.696732
+  type: 'test'
+  ...
+# Subtest: validates object bodies and required strings
+ok 24 - validates object bodies and required strings
+  ---
+  duration_ms: 1.704842
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 25 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.439713
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 26 - extracts only final AI text from agent state
+  ---
+  duration_ms: 1.127311
+  type: 'test'
+  ...
+# Subtest: exactly six official university policies
+ok 27 - exactly six official university policies
+  ---
+  duration_ms: 1.993158
+  type: 'test'
+  ...
+# Subtest: normalizes paraphrases and supports multi-topic queries
+ok 28 - normalizes paraphrases and supports multi-topic queries
+  ---
+  duration_ms: 1.032849
+  type: 'test'
+  ...
+# Subtest: agent instruction prohibits policy invention
+ok 29 - agent instruction prohibits policy invention
+  ---
+  duration_ms: 1.261133
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 30 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.872697
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 31 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.17835
+  type: 'test'
+  ...
+# Subtest: validates object bodies and required strings
+ok 32 - validates object bodies and required strings
+  ---
+  duration_ms: 1.508867
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 33 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.49724
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 34 - extracts only final AI text from agent state
+  ---
+  duration_ms: 3.339648
+  type: 'test'
+  ...
+# Subtest: all official totals are computed from records
+ok 35 - all official totals are computed from records
+  ---
+  duration_ms: 9.413102
+  type: 'test'
+  ...
+# Subtest: proposed purchase over budget calculated deterministically
+ok 36 - proposed purchase over budget calculated deterministically
+  ---
+  duration_ms: 0.177678
+  type: 'test'
+  ...
+# Subtest: calculations support empty dataset and over-budget cases
+ok 37 - calculations support empty dataset and over-budget cases
+  ---
+  duration_ms: 1.389116
+  type: 'test'
+  ...
+# Subtest: does not mutate baseline data
+ok 38 - does not mutate baseline data
+  ---
+  duration_ms: 0.249556
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 39 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.738114
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 40 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.185359
+  type: 'test'
+  ...
+# Subtest: validates object bodies and required strings
+ok 41 - validates object bodies and required strings
+  ---
+  duration_ms: 1.181282
+  type: 'test'
+  ...
+# Subtest: validates optional text, lists and positive weeks
+ok 42 - validates optional text, lists and positive weeks
+  ---
+  duration_ms: 0.33157
+  type: 'test'
+  ...
+# Subtest: extracts only final AI text from agent state
+ok 43 - extracts only final AI text from agent state
+  ---
+  duration_ms: 0.961781
+  type: 'test'
+  ...
+# Subtest: matches official catalogue and exact/partial lookups
+ok 44 - matches official catalogue and exact/partial lookups
+  ---
+  duration_ms: 0.750602
+  type: 'test'
+  ...
+# Subtest: maxPrice is inclusive and RAM filters exclude missing values
+ok 45 - maxPrice is inclusive and RAM filters exclude missing values
+  ---
+  duration_ms: 0.750573
+  type: 'test'
+  ...
+# Subtest: stock lookup discloses unavailable items
+ok 46 - stock lookup discloses unavailable items
+  ---
+  duration_ms: 1.578121
+  type: 'test'
+  ...
+# Subtest: bundle total is deterministic and protects against stock limits
+ok 47 - bundle total is deterministic and protects against stock limits
+  ---
+  duration_ms: 0.383238
+  type: 'test'
+  ...
+# Subtest: accepts a valid request and rejects empty object
+ok 48 - accepts a valid request and rejects empty object
+  ---
+  duration_ms: 0.948842
+  type: 'test'
+  ...
+# Subtest: rejects invalid body shape and required blank fields
+ok 49 - rejects invalid body shape and required blank fields
+  ---
+  duration_ms: 0.178079
+  type: 'test'
+  ...
+1..49
+# tests 49
+# suites 0
+# pass 49
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 324.082736

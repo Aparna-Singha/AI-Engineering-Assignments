@@ -1,0 +1,17 @@
+{
+  "name": "ai-engineering-assignments",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "week-1/0*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test week-1/0*/tests/*.test.js",
+    "test:http": "node --test week-1/0*/http-tests/*.test.js",
+    "check": "node scripts/check-syntax.mjs"
+  }
+}
