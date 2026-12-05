@@ -1,6 +1,6 @@
 import {tool} from 'langchain';import {z} from 'zod';
 import {searchProduct,filterProducts,checkStock,bundleTotal} from './domain.js';
-function logged(name,fn){return async args=>{console.info(`[tool] ${name} executed`);return JSON.stringify(fn(args));};}
+function logged(name,fn){return async args=>{const result=fn(args);console.info(`[tool] ${name} executed args=${JSON.stringify(args)} result=${JSON.stringify(result)}`);return JSON.stringify(result);};}
 export const storeTools=[
   tool(logged('search_product',({productName})=>searchProduct(productName)),{name:'search_product',description:'Find matching fictional store products and internal prices by product name.',schema:z.object({productName:z.string().min(1)})}),
   tool(logged('filter_products',data=>filterProducts(data)),{name:'filter_products',description:'Filter store catalogue by required category, optional inclusive maximum price and optional minimum RAM in gigabytes. Always returns stock.',schema:z.object({category:z.string().min(1),maxPrice:z.number().finite().nonnegative().optional(),minRamGB:z.number().int().positive().optional()})}),

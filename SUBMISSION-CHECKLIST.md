@@ -1,20 +1,20 @@
-# Week 1 submission checklist
+# Week 1 submission checklist — 2026-12-06
 
-- [x] Six separate project folders / entry files
-- [x] JavaScript source and package.json per assignment
-- [x] `.gitignore` and `.env.example` per assignment
-- [x] Individual READMEs with setup, endpoint and tests
-- [x] At least five official acceptance requests *defined* per assignment in Postman collections
-- [x] Offline pure JavaScript unit tests
-- [x] Dependencies installed successfully in GitHub Actions
-- [ ] Review and commit an npm lockfile for reproducible installs
-- [x] Run dependency-backed mocked Express HTTP contract tests in GitHub Actions
-- [ ] Live Gemini tests for 01–06
-- [ ] Live Tavily research for 03 and online comparisons in 06
-- [ ] At least five real executed HTTP request response screenshots *per assignment* (30 minimum)
-- [ ] Real terminal tool-execution logs for agent assignments 03–06
-- [ ] Confirm no secrets / personal data in screenshots and logs
-- [x] Publish into authorized student-owned [GitHub repository](https://github.com/Aparna-Singha/AI-Engineering-Assignments)
-- [ ] Review AI-generated code and comply with school AI-use rules
+- [x] Six projects with source, package files, READMEs, `.env.example` files and Postman collections
+- [x] At least five genuinely executed acceptance requests per assignment — 47 final records total
+- [x] 30 labeled screenshots of saved live request/response evidence — five per assignment; **not Postman captures**
+- [x] Genuine agent tool logs for 03–06, including rate-limit history
+- [x] Local private configuration for 02 and 04–06; ordinary standalone startup and live HTTP 200 verified
+- [x] Live Gemini across all six; Tavily execution observed for 03 and 06
+- [x] Recheck support late-return policy and shopping 16 GB recommendation fixes
+- [x] `npm run check` — 69 files pass
+- [x] `npm test` — 49/49 pass
+- [x] `npm run test:http` — 24/24 pass
+- [x] Independently inspect cited external pages and label unsupported/inaccessible claims in [source audit](WEEK1-SOURCE-AUDIT.md)
+- [ ] Obtain direct Postman screenshots if the evaluator requires captures from the HTTP client itself; follow [manual steps](WEEK1-VERIFICATION.md#screenshot-limitation-and-exact-manual-capture-steps)
+- [ ] Recheck Assignment 06's external prices against current retailer offers for exact variants; the latest cited offer is inaccessible and the accessible price is from a 2025 article
+- [ ] Confirm inaccessible or closed Assignment 03 postings before presenting them as current opportunities
+- [ ] Review AI-generated code and school AI-use rules
+- [ ] Obtain approval before any push
 
-**Important:** Postman request definitions are not executed test evidence. Offline unit tests are not proof of live AI behavior. Do not check any item without checking its artifact.
+Private `.env` files are ignored by Git. The untracked lockfile and evidence artifacts are available for review before a later commit. No publication has occurred.

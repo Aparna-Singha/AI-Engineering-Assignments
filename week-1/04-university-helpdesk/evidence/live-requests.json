@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "Library hours",
+    "started": "2026-12-05T20:22:28.838Z",
+    "status": 200,
+    "request": {
+      "prompt": "Can I enter the library at 9 PM?"
+    },
+    "response": "{\"response\":\"Yes, you can enter the library at 9 PM. The library is open from 8 AM to 10 PM.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Fee deadline",
+    "started": "2026-12-05T19:12:14.555Z",
+    "status": 200,
+    "request": {
+      "prompt": "When must I pay fees?"
+    },
+    "response": "{\"response\":\"The semester fee payment deadline is December 5.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Insufficient attendance",
+    "started": "2026-12-05T19:12:15.458Z",
+    "status": 200,
+    "request": {
+      "prompt": "Is 70% attendance enough?"
+    },
+    "response": "{\"response\":\"No. The university requires a minimum attendance of 75%.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Exams and fees",
+    "started": "2026-12-05T19:12:16.295Z",
+    "status": 200,
+    "request": {
+      "prompt": "When are exams and fees due?"
+    },
+    "response": "{\"response\":\"End-term examinations begin on December 15, and the semester fee payment deadline is December 5.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Unknown Wi-Fi password",
+    "started": "2026-12-05T19:12:17.900Z",
+    "status": 200,
+    "request": {
+      "prompt": "What is the hostel Wi-Fi password?"
+    },
+    "response": "{\"response\":\"I'm sorry, but the hostel Wi-Fi password is not available in the university information system.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Scholarship not guaranteed",
+    "started": "2026-12-05T19:27:22.399Z",
+    "status": 200,
+    "request": {
+      "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"
+    },
+    "response": "{\"response\":\"No, you are not guaranteed a scholarship. Having a CGPA above 9 makes you *eligible to apply* for a merit scholarship.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Late assignments",
+    "started": "2026-12-05T19:27:23.988Z",
+    "status": 200,
+    "request": {
+      "prompt": "What is the late submission penalty?"
+    },
+    "response": "{\"response\":\"Late submissions carry a penalty of 10% per day.\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  },
+  {
+    "scenario": "Empty prompt",
+    "started": "2026-12-05T19:27:25.402Z",
+    "status": 400,
+    "request": {
+      "prompt": ""
+    },
+    "response": "{\"error\":\"prompt must be a non-empty string (max 4000 characters)\"}",
+    "url": "http://localhost:3004/helpdesk/chat"
+  }
+]

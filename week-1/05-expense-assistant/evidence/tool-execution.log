@@ -1,0 +1,21 @@
+Listening on http://localhost:3005
+[tool] get_total_expenses executed
+[agent-tool] executed=get_total_expenses
+[tool] get_category_expenses executed
+[agent-tool] executed=get_category_expenses
+[tool] get_expense_breakdown executed
+[agent-tool] executed=get_expense_breakdown
+[tool] get_budget_status executed
+[agent-tool] executed=get_budget_status
+[tool] get_budget_status executed
+[agent-tool] executed=get_budget_status
+Listening on http://localhost:3005
+[tool] get_expense_breakdown executed
+[tool] get_total_expenses executed
+[agent-tool] executed=get_expense_breakdown
+[agent-tool] executed=get_total_expenses
+[tool] get_category_expenses executed
+[agent-tool] executed=get_category_expenses
+Listening on http://localhost:3005
+[tool] get_total_expenses executed
+[agent-tool] executed=get_total_expenses

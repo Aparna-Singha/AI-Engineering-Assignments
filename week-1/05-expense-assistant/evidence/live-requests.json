@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "Total",
+    "started": "2026-12-05T20:22:31.568Z",
+    "status": 200,
+    "request": {
+      "prompt": "How much have I spent?"
+    },
+    "response": "{\"response\":\"You have spent a total of ₹13,500 this month.\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Food amount",
+    "started": "2026-12-05T19:13:57.845Z",
+    "status": 200,
+    "request": {
+      "prompt": "How much did I spend on food?"
+    },
+    "response": "{\"response\":\"You spent ₹2,200 on food.\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Highest category",
+    "started": "2026-12-05T19:13:59.184Z",
+    "status": 200,
+    "request": {
+      "prompt": "Which category is highest?"
+    },
+    "response": "{\"response\":\"Based on your expense breakdown, the highest spending category is **shopping** with a total of **₹5,500**.\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Remaining budget",
+    "started": "2026-12-05T19:14:00.241Z",
+    "status": 200,
+    "request": {
+      "prompt": "How much budget remains?"
+    },
+    "response": "{\"response\":\"Your remaining budget is **₹6,500** (out of a total monthly budget of ₹20,000, with ₹13,500 spent so far).\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Proposed 8000",
+    "started": "2026-12-05T19:14:01.160Z",
+    "status": 200,
+    "request": {
+      "prompt": "Can I spend another INR 8000?"
+    },
+    "response": "{\"response\":\"No, you cannot spend another INR 8,000 within your current budget. \\n\\nHere are the details from your budget status:\\n* **Total Monthly Budget:** INR 20,000\\n* **Amount Already Spent:** INR 13,500\\n* **Remaining Budget:** INR 6,500\\n* **Proposed Amount:** INR 8,000\\n* **Shortfall:** The proposed amount exceeds your remaining budget by INR 1,500 (leaving you with a deficit of INR -1,500 if you proceed).\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Budget suggestions",
+    "started": "2026-12-05T19:27:26.626Z",
+    "status": 200,
+    "request": {
+      "prompt": "How can I reduce expenses?"
+    },
+    "response": "{\"response\":\"To help you reduce your expenses, let's look at your current spending breakdown (totaling ₹13,500):\\n\\n* **Shopping:** ₹5,500 (40.7% of total spending)\\n* **Entertainment:** ₹2,200 (16.3%)\\n* **Food:** ₹2,200 (16.3%)\\n* **Travel:** ₹1,800 (13.3%)\\n* **Utilities:** ₹1,800 (13.3%)\\n\\n**Suggestions to reduce expenses:**\\n1. **Focus on Shopping:** Since shopping is your largest expense by far at ₹5,500, setting a strict monthly cap here would have the biggest impact on your savings.\\n2. **Review Entertainment and Food:** Combined, these account for ₹4,400. Cutting back on dining out, takeout, or discretionary entertainment could yield quick savings.\\n3. **Travel and Utilities:** These are your lowest expenses at ₹1,800 each and likely represent fixed or necessary costs, so they offer less flexibility for cuts compared to discretionary categories.\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Unknown rent",
+    "started": "2026-12-05T19:27:29.815Z",
+    "status": 200,
+    "request": {
+      "prompt": "How much did I spend on rent?"
+    },
+    "response": "{\"response\":\"You have not recorded any expenses under the \\\"rent\\\" category (total spending for rent is ₹0).\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  },
+  {
+    "scenario": "Empty prompt",
+    "started": "2026-12-05T19:27:30.848Z",
+    "status": 400,
+    "request": {
+      "prompt": " "
+    },
+    "response": "{\"error\":\"prompt must be a non-empty string (max 4000 characters)\"}",
+    "url": "http://localhost:3005/expenses/chat"
+  }
+]

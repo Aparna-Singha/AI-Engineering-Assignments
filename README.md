@@ -2,7 +2,7 @@
 
 Six independent Node.js / Express backend AI applications following the [official SST Batch 2028-B Week 1 assignment guide](https://github.com/mrinal1224/L-D_AI-Batch-2028-B/tree/master/assignments/week-1).
 
-**Status (2026-12-04):** Six applications published on GitHub. GitHub Actions passed dependency installation, syntax checking, 49 unit tests, and mocked Express HTTP contract tests. Live Gemini/Tavily runs, actual response screenshots, and tool execution logs remain pending; this is **not yet submission-ready**.
+**Status (2026-12-06):** The local verification recorded 47 live requests, 30 clearly labeled screenshots rendered from those saved responses, and agent tool logs. Syntax, unit, and mocked HTTP tests pass. External price claims in Assignment 06 need further grounding; direct Postman screenshots may be needed if the evaluator requires them. These latest changes have not been pushed.
 
 ## Applications
 
@@ -46,16 +46,16 @@ Each service has its own importable Postman collection under `postman/collection
 
 Run pure unit tests without API credentials: `npm test`. Run HTTP contract tests with injected fake responders after installing npm packages: `npm run test:http`. The HTTP tests intentionally do not spend provider credits and do not establish real agent behavior.
 
-See [Week 1 verification](WEEK1-VERIFICATION.md), [submission checklist](SUBMISSION-CHECKLIST.md) and [study guide](STUDY-GUIDE.md).
+See [Week 1 verification](WEEK1-VERIFICATION.md), [source audit](WEEK1-SOURCE-AUDIT.md), [submission checklist](SUBMISSION-CHECKLIST.md) and [study guide](STUDY-GUIDE.md).
 
 ## Security
 
 - `.env` and `node_modules` ignored by Git
-- No live credentials, personal data or simulated screenshots committed
+- No live credentials or personal data in saved evidence; screenshots are labeled renderings of genuine saved responses
 - User-provided text and external search results are treated as untrusted
 - HTTP 502 used for upstream failures rather than returning raw stack traces
 - External market evidence must come from actual search-tool execution
 
 ## Notes
 
-Do not submit until the live acceptance cases and screenshot/tool-log requirements have been fulfilled and checked. Read and understand the code before evaluation; do not misrepresent the use of AI assistance.
+Review the remaining source-accuracy and screenshot-provenance limits in the verification report before submission. Read and understand the code before evaluation; do not misrepresent the use of AI assistance.

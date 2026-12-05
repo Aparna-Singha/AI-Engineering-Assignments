@@ -1,0 +1,92 @@
+[
+  {
+    "scenario": "MacBook Air price",
+    "started": "2026-12-05T19:17:15.346Z",
+    "status": 200,
+    "request": {
+      "prompt": "Price of MacBook Air?"
+    },
+    "response": "{\"response\":\"In our store, the **MacBook Air** (laptop category, 16GB RAM) is priced at **₹90,000** and is currently in stock (3 units available). \\n\\n*(Note: Our store catalogue has generic model configurations, so this internal price cannot be directly equated to specific configurations found in external online markets.)*\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Laptops within 60000",
+    "started": "2026-12-05T19:17:18.985Z",
+    "status": 200,
+    "request": {
+      "prompt": "Laptops under or equal to INR 60000?"
+    },
+    "response": "{\"response\":\"I'm sorry, but we currently do not have any laptops available in our store catalogue under or equal to INR 60,000 in stock.\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Dell availability",
+    "started": "2026-12-05T19:17:20.406Z",
+    "status": 200,
+    "request": {
+      "prompt": "Is Dell Inspiron available?"
+    },
+    "response": "{\"response\":\"The Dell Inspiron is currently **out of stock** in our store catalogue.\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Available 16 GB",
+    "started": "2026-12-05T19:26:54.252Z",
+    "status": 200,
+    "request": {
+      "prompt": "Recommend an available 16GB laptop within INR 60000"
+    },
+    "response": "{\"response\":\"Based on your criteria of 16GB RAM and a budget within INR 60,000, here is the available option in our store:\\n\\n* **ASUS Vivobook**\\n  * **RAM:** 16GB\\n  * **Price:** INR 55,000\\n  * **Stock:** In stock (5 available)\\n\\n*(Note: The Dell Inspiron matches your specifications in terms of price and RAM, but it is currently out of stock and cannot be purchased.)*\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Online price comparison",
+    "started": "2026-12-05T20:28:34.331Z",
+    "url": "http://localhost:3006/shopping/chat",
+    "status": 200,
+    "request": {
+      "prompt": "Compare ASUS Vivobook with online prices"
+    },
+    "response": "{\"response\":\"Here is a comparison between our store's offering for the **ASUS Vivobook** and available online market prices:\\n\\n### **Store Pricing & Availability**\\n* **Product:** ASUS Vivobook (16GB RAM)\\n* **Store Price:** ₹55,000\\n* **Stock Status:** In stock (5 units available)\\n\\n---\\n\\n### **Online Market Prices**\\nBecause our catalogue lists a general store product rather than specific processor configurations or model numbers, exact like-for-like external matches are not available. However, online retailers list various ASUS Vivobook configurations (16GB RAM variants) as follows:\\n\\n* **ASUS Vivobook 16 (Intel Core i5-13420H, 16GB RAM, 512GB SSD - Model X1605VA-MB1627WS)**\\n  * **Price:** ₹47,960 (Offer price on Amazon)\\n  * **Source:** [Dealsmagnet / Amazon](https://www.dealsmagnet.com/deal/asus-vivobook-16-intel-core-i5-13420H-processor-16-1bPH77lG)\\n\\n* **ASUS Vivobook 16 (Intel Core i9-13900H, 16GB RAM, 512GB SSD - Model X1605VA-MB947WS)**\\n  * **Price:** ₹79,990 (Lowest online price on Amazon)\\n  * **Source:** [Tech Stories India](https://techstoriesindia.in/2025/02/asus-vivobook-16-x1605va-mb9947ws)\\n\\n---\\n\\n### **Summary**\\nOur store price of **₹55,000** sits comfortably in the mid-range of online pricing for 16GB RAM ASUS Vivobook models—higher than entry-level i5 configurations found online during specific promotional discounts, but significantly lower than high-performance Core i9 configurations.\"}"
+  },
+  {
+    "scenario": "Laptop and accessories",
+    "started": "2026-12-05T19:26:57.044Z",
+    "status": 200,
+    "request": {
+      "prompt": "Suggest a laptop and accessories within INR 60000"
+    },
+    "response": "{\"response\":\"Here is a great bundle suggestion within your **INR 60,000** budget, featuring an in-stock laptop and essential accessories:\\n\\n### **Recommended Bundle**\\n1. **Laptop:** **ASUS Vivobook** \\n   - **Price:** INR 55,000\\n   - **Specs:** 16GB RAM (In stock)\\n2. **Accessory 1:** **Logitech Mouse**\\n   - **Price:** INR 1,500 (In stock)\\n3. **Accessory 2:** **Mechanical Keyboard**\\n   - **Price:** INR 3,500 (In stock)\\n\\n### **Total Price Calculation**\\n- **Total Bundle Cost:** INR 60,000\\n- **Budget Limit:** INR 60,000\\n- **Remaining Balance:** INR 0 *(Fits your budget perfectly!)*\\n\\n*Note: The Dell Inspiron is also available in our catalog at INR 60,000, but it is currently out of stock. The Lenovo IdeaPad is available for INR 45,000 (8GB RAM) if you prefer to leave extra room in your budget for other accessories.*\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "General knowledge",
+    "started": "2026-12-05T19:26:59.926Z",
+    "status": 200,
+    "request": {
+      "prompt": "What is an operating system?"
+    },
+    "response": "{\"response\":\"An **operating system (OS)** is the most important software that runs on a computer. It manages the computer's hardware, software resources, and provides common services for computer programs. \\n\\nThink of it as the manager or conductor of an orchestra:\\n* **Hardware Management:** It coordinates hardware components such as the CPU, memory (RAM), storage drives, keyboard, mouse, and display screen, ensuring that all physical parts communicate smoothly with software applications.\\n* **Resource Allocation:** When you run multiple programs at once, the operating system decides how much processing power, memory, and time each program gets so they don't interfere with one another.\\n* **User Interface (UI):** It provides the bridge between the user and the machine, whether through a graphical interface (icons, windows, and mouse clicks) or a command-line interface (text-based commands).\\n* **Application Platform:** It provides a stable environment and a standard set of services (like file management and networking) that software developers can rely on when building applications.\\n\\nCommon examples of operating systems include **Microsoft Windows**, **macOS**, **Linux**, **iOS**, and **Android**.\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Unknown product",
+    "started": "2026-12-05T19:27:01.221Z",
+    "status": 200,
+    "request": {
+      "prompt": "Do you stock Acer Ultra? "
+    },
+    "response": "{\"response\":\"We do not currently stock any product named \\\"Acer Ultra\\\" in our store catalogue.\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  },
+  {
+    "scenario": "Empty prompt",
+    "started": "2026-12-05T19:27:02.024Z",
+    "status": 400,
+    "request": {
+      "prompt": ""
+    },
+    "response": "{\"error\":\"prompt must be a non-empty string (max 4000 characters)\"}",
+    "url": "http://localhost:3006/shopping/chat"
+  }
+]

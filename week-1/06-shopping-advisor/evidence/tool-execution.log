@@ -1,0 +1,59 @@
+Listening on http://localhost:3006
+[tool] search_product executed
+[agent-tool] executed=search_product
+[tool] filter_products executed
+[agent-tool] executed=filter_products
+[tool] search_product executed
+[agent-tool] executed=search_product
+[tool] filter_products executed
+[tool] filter_products executed
+[upstream] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 36.381623912s.
+[tool] search_product executed
+[agent-tool] executed=search_product
+[agent-tool] executed=tavily_search
+Listening on http://localhost:3006
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] filter_products executed
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] filter_products executed
+[tool] calculate_bundle_total executed
+[tool] calculate_bundle_total executed
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=calculate_bundle_total
+[agent-tool] executed=calculate_bundle_total
+[tool] search_product executed
+[agent-tool] executed=search_product
+Listening on http://localhost:3006
+[tool] filter_products executed args={"category":"laptops","maxPrice":60000,"minRamGB":16} result=[{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB"},{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"stock":0,"ram":"16GB"}]
+[agent-tool] executed=filter_products
+[tool] filter_products executed args={"category":"laptops","maxPrice":60000} result=[{"id":1,"name":"Lenovo IdeaPad","category":"laptop","price":45000,"stock":8,"ram":"8GB"},{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB"},{"id":4,"name":"Dell Inspiron","category":"laptop","price":60000,"stock":0,"ram":"16GB"}]
+[tool] filter_products executed args={"category":"accessories","maxPrice":15000} result=[{"id":5,"name":"Logitech Mouse","category":"accessories","price":1500,"stock":20},{"id":6,"name":"Mechanical Keyboard","category":"accessories","price":3500,"stock":12}]
+[tool] calculate_bundle_total executed args={"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Logitech Mouse","quantity":1},{"productName":"Mechanical Keyboard","quantity":1}],"budget":60000} result={"lines":[{"name":"ASUS Vivobook","quantity":1,"lineTotal":55000},{"name":"Logitech Mouse","quantity":1,"lineTotal":1500},{"name":"Mechanical Keyboard","quantity":1,"lineTotal":3500}],"total":60000,"currency":"INR","withinBudget":true,"remaining":0}
+[agent-tool] executed=filter_products
+[agent-tool] executed=filter_products
+[agent-tool] executed=calculate_bundle_total
+[tool] search_product executed args={"productName":"Acer Ultra"} result={"found":false,"message":"No matching store product"}
+[agent-tool] executed=search_product
+Listening on http://localhost:3006
+[tool] search_product executed args={"productName":"ASUS Vivobook"} result={"found":true,"products":[{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB"}]}
+[agent-tool] executed=search_product
+[agent-tool] executed=tavily_search
+Listening on http://localhost:3006
+[tool] search_product executed args={"productName":"ASUS Vivobook"} result={"found":true,"products":[{"id":2,"name":"ASUS Vivobook","category":"laptop","price":55000,"stock":5,"ram":"16GB"}]}
+[agent-tool] executed=search_product
+[agent-tool] executed=tavily_search
